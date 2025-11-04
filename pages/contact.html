@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact</title>
+    <link rel="stylesheet" href="../css/output.css" />
+  </head>
+  <body class="min-h-screen w-full overflow-x-hidden flex flex-col">
+    <!-- Header  -->
+    <header
+      class="bg-[#0D0D0D] w-full max-w-[1540px] px-5 mx-auto max-[375px]:px-3 sticky top-0 z-999"
+    >
+      <div
+        class="flex items-center justify-between px-[110px] py-5 max-[375px]:px-4 max-[375px]:flex-col max-[375px]:gap-4"
+      >
+        <!-- Logo -->
+        <a href="./index.html">
+          <img
+            class="w-32 h-32 max-[375px]:w-20 max-[375px]:h-20"
+            src="../images/White-logo.svg"
+            alt="White-Logo"
+          />
+        </a>
+
+        <!-- Navigation -->
+        <nav
+          class="uppercase flex items-center content-between gap-12 ml-[-450px] max-[1400px]:hidden pl-[130px] max-[375px]:flex max-[375px]:flex-col max-[375px]:gap-3 max-[375px]:ml-0 max-[375px]:pl-0"
+        >
+          <a
+            class="text-[white] hover:text-[#F2C79B] duration-500 text-sm"
+            href="./index.html"
+            >Home</a
+          >
+          <a
+            class="text-[white] hover:text-[#F2C79B] duration-500 text-sm"
+            href="./pages/about-us.html"
+            >About us</a
+          >
+          <a
+            class="text-[white] hover:text-[#F2C79B] duration-500 text-sm"
+            href="./pages/sermon.html"
+            >Sermon</a
+          >
+          <a
+            class="text-[white] hover:text-[#F2C79B] duration-500 text-sm"
+            href="./pages/blog.html"
+            >Blog</a
+          >
+        </nav>
+
+        <a
+          class="bg-[#FFD2A4] hover:bg-[#F2C79B] hover:text-[#FFFFFF] transition-all duration-500 leading-1.6 uppercase mr-[110px] px-12 py-5 rounded-xl inline-block max-[375px]:px-6 max-[375px]:py-3 max-[375px]:text-sm max-[375px]:mr-0"
+          href="./pages/contact.html"
+        >
+          Contact us
+        </a>
+      <!-- Burger-menu -->
+      <input type="checkbox" id="burger" class="peer hidden" />
+
+      <label
+        for="burger"
+        class="absolute right-8 top-10 cursor-pointer lg:hidden"
+      >
+        <img src="../images/burger-menu.png" alt="burger" class="w-8 h-8" />
+      </label>
+
+      <div
+        class="fixed top-0 left-0 w-[250px] h-screen bg-white flex flex-col gap-5 p-5 -translate-x-full peer-checked:translate-x-0 transition lg:hidden z-50"
+      >
+        <a class="hover:text-[#F2C79B] duration-500 hover:bg-[#FFD2A4] duration-500 rounded-xl hover:flex justify-center duration-500" href="./index.html" class="text-black uppercase">Home</a>
+        <a class="hover:text-[#F2C79B] duration-500 hover:bg-[#FFD2A4] duration-500 rounded-xl hover:flex justify-center duration-500" href="./pages/about-us.html" class="text-black uppercase">About us</a>
+        <a class="hover:text-[#F2C79B] duration-500 hover:bg-[#FFD2A4] duration-500 rounded-xl hover:flex justify-center duration-500" href="./pages/sermon.html" class="text-black uppercase">Sermon</a>
+        <a class="hover:text-[#F2C79B] duration-500 hover:bg-[#FFD2A4] duration-500 rounded-xl hover:flex justify-center duration-500" href="./pages/blog.html" class="text-black uppercase">Blog</a>
+        <a class="hover:text-[#F2C79B] duration-500 hover:bg-[#FFD2A4] duration-500 rounded-xl hover:flex justify-center duration-500" href="./pages/contact.html" class="text-black uppercase">Contact us</a>
+      </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section
+        class="w-full mt-[-175px] pt-[150px] max-w-[1540px] px-5 mx-auto sm:text-base relative max-[375px]:px-3"
+      >
+        <div
+          class="text-black pt-40 pl-[110px] relative z-999 max-[375px]:pt-24 max-[375px]:pl-4"
+        >
+          <p
+            class="font-bold uppercase text-base text-[#FFD2A4] max-[375px]:text-sm"
+          >
+            Contact
+          </p>
+          <h2
+            class="uppercase pt-4 font-bold text-[48px] text-white max-[375px]:text-[26px] max-[375px]:leading-8"
+          >
+            Get in touch with <br />
+            our CHURCH
+          </h2>
+        </div>
+        <img
+          class="absolute top-[170px] w-full -ml-5 max-[375px]:static max-[375px]:w-full max-[375px]:ml-0 max-[375px]:mt-5"
+          src="../images/Contact.png"
+          alt="About-us"
+        />
+      </section>
+
+      <!-- Contact-Form -->
+      <div class="sm:text-base flex flex-col">
+        <section
+          class="w-full max-w-[1540px] px-5 mx-auto pt-60 bg-[#FFF5EB] max-[375px]:pt-16 max-[375px]:px-3"
+        >
+          <div class="flex flex-col pl-28 max-[375px]:pl-4 max-[375px]:w-full">
+            <h2
+              class="text-[24px] uppercase font-bold mb-8 max-[375px]:text-[18px] max-[375px]:mb-4"
+            >
+              Contact form:
+            </h2>
+
+            <form
+              action="https://echo.htmlacademy.ru"
+              class="flex flex-col gap-5 w-[630px] max-[375px]:w-full"
+            >
+              <input
+                class="w-full h-16 px-4 border border-[#e5e5e5] rounded-md max-[375px]:h-[48px] max-[375px]:text-sm"
+                type="text"
+                name="fullName"
+                placeholder="Your full Name"
+              />
+
+              <input
+                class="w-full h-16 px-4 border border-[#e5e5e5] rounded-md max-[375px]:h-[48px] max-[375px]:text-sm"
+                type="email"
+                name="email"
+                placeholder="Your Email"
+              />
+
+              <input
+                class="w-full h-16 px-4 border border-[#e5e5e5] rounded-md max-[375px]:h-[48px] max-[375px]:text-sm"
+                type="text"
+                name="query"
+                placeholder="Query Related"
+              />
+
+              <textarea
+                class="w-full px-4 py-3 border border-[#e5e5e5] rounded-md max-[375px]:text-sm"
+                name="message"
+                placeholder="Message"
+              ></textarea>
+
+              <button
+                type="submit"
+                class="bg-[#FFD2A4] text-black uppercase rounded-md py-3 px-6 max-[375px]:text-sm max-[375px]:px-4 max-[375px]:py-2"
+              >
+                Send message
+              </button>
+            </form>
+          </div>
+
+          <div class="relative max-[375px]:static max-[375px]:mt-10">
+            <div
+              class="absolute right-[300px] bottom-[300px] max-[375px]:static max-[375px]:mb-6"
+            >
+              <h3 class="text-[16px] font-bold">Address</h3>
+              <span class="font-bold text-[20px] uppercase"
+                >NH 234 Public Square <br />
+                San Francisco 65368</span
+              >
+            </div>
+
+            <div
+              class="absolute right-[265px] bottom-[180px] max-[375px]:static max-[375px]:mb-6"
+            >
+              <h3 class="text-[16px] font-bold">Contact Details</h3>
+              <span class="font-bold text-[20px] uppercase"
+                >(480) 555-0103 <br />
+                finsweet@example.com</span
+              >
+            </div>
+
+            <div
+              class="absolute right-[450px] bottom-[100px] max-[375px]:static max-[375px]:flex max-[375px]:flex-col max-[375px]:gap-2"
+            >
+              <h3 class="text-[16px] font-bold">Find us here</h3>
+              <div class="flex gap-[40px] max-[375px]:gap-4">
+                <a href="#" target="_blank">
+                  <img src="../images/Facebook.svg" alt="Facebook" />
+                </a>
+                <a href="#" target="_blank">
+                  <img src="../images/twitter.svg" alt="Twitter" />
+                </a>
+                <a href="#" target="_blank">
+                  <img src="../images/in.svg" alt="In" />
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+   <!-- Footer -->
+   <footer class="bg-[#1C1D28] w-full max-w-[1540px] px-5 mx-auto mt-32">
+  <section class="flex flex-row justify-start max-[900px]:flex-col max-[900px]:gap-8">
+    <div class="pl-[110px] -mt-5 gap-[27px] uppercase max-[900px]:ml-[30px]">
+      <a href="./index.html">
+        <img class="mt-[100px] pb-7" src="./images/Bright-logo.svg" alt="Bright-logo" />
+      </a>
+      <address class="text-[#FFFFFF]">
+        <p class="pb-8">© Copyright Finsweet 2022</p>
+        <p class="pb-4">(480) 555-0103</p>
+        <p class="pb-4">4517 Washington Ave.</p>
+        <p class="pb-[72px]">finsweet@example.com</p>
+      </address>
+    </div>
+
+    <div>
+      <div class="pl-[278px] pt-[85px] max-[900px]:ml-[-150px] text-white">
+        <h2 class="text-xl pb-5">Quicklinks</h2>
+        <ul class="text-base uppercase">
+          <a href="./pages/about-us.html" target="_blank">
+            <li class="pb-6 hover:text-[#FFD2A4]">About us</li>
+          </a>
+          <a href="./pages/sermon.html" target="_blank">
+            <li class="pb-6 hover:text-[#FFD2A4]">Sermons</li>
+          </a>
+          <a href="./pages/sermon-event.html" target="_blank">
+            <li class="pb-6 hover:text-[#FFD2A4]">Events</li>
+          </a>
+          <a href="./pages/blog.html" target="_blank">
+            <li class="pb-6 hover:text-[#FFD2A4]">Blog</li>
+          </a>
+        </ul>
+      </div>
+    </div>
+
+    <div class="pl-[72px] pt-[50px] text-white max-[900px]:mt-10">
+      <h3 class="pt-[37px] pb-5 text-xl">Connect</h3>
+      <ul class="flex flex-row gap-4 max-[900px]:justify-start">
+        <a href="#"><li><img src="./images/Facebook.svg" alt="Facebook" /></li></a>
+        <a href="#"><li><img src="./images/twitter.svg" alt="Twitter" /></li></a>
+        <a href="#"><li><img src="./images/in.svg" alt="Group" /></li></a>
+      </ul>
+    </div>
+
+    <div class="px-[115px] pt-[70px] pb-[100px] max-[900px]:px-5">
+      <h2 class="uppercase text-3xl font-bold mb-10 text-white">
+        Subscribe to get Latest <br />
+        Updates and News
+      </h2>
+      <div class="relative">
+        <input
+          type="email"
+          placeholder="Yourmail@gmail.com"
+          name="email"
+          class="w-full max-w-[500px] h-[60px] rounded-xl border border-gray-500 pl-4 pr-4 text-sm text-white"
+        />
+        <a href="#" target="_blank">
+          <button
+            class="absolute top-px right-px uppercase bg-[#FFD2A4] px-[58px] py-[18px] rounded-2xl text-black hover:text-[#FFFFFF]"
+          >
+            Subscribe
+          </button>
+        </a>
+      </div>
+    </div>
+  </section>
+</footer>
+  </body>
+</html>

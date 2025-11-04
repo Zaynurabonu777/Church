@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blog</title>
+    <link rel="stylesheet" href="../css/output.css" />
+  </head>
+  <body>
+    <!-- Header  -->
+    <header class="bg-[#0D0D0D] w-full max-w-[1540px] px-5 mx-auto sticky top-0 z-999">
+      <div class="flex items-center justify-between px-[110px] py-5 relative">
+        <!-- Logo -->
+        <a href="../index.html">
+          <img
+            class="w-32 h-32"
+            src="../images/White-logo.svg"
+            alt="White-Logo"
+          />
+        </a>
+
+        <!-- Navigation -->
+        <nav
+          class="uppercase flex items-center content-between gap-12 ml-[-450px] max-[1024px]:hidden pl-[130px]"
+        >
+          <a
+            class="text-[white] hover:text-[#F2C79B] duration-500"
+            href="./index.html"
+            target="_blank"
+            >Home</a
+          >
+          <a
+            class="text-[white] hover:text-[#F2C79B] duration-500"
+            href="./pages/about-us.html"
+            target="_blank"
+            >About us</a
+          >
+          <a
+            class="text-[white] hover:text-[#F2C79B] duration-500"
+            href="./pages/sermon.html"
+            target="_blank"
+            >Sermon</a
+          >
+          <a
+            class="text-[white] hover:text-[#F2C79B] duration-500"
+            href="./pages/blog.html"
+            target="_blank"
+            >Blog</a
+          >
+        </nav>
+
+        <a
+          class="bg-[#FFD2A4] hover:bg-[#F2C79B] hover:text-[#FFFFFF] transition-all duration-500 leading-1.6 uppercase mr-[110px] px-12 py-5 rounded-xl inline-block max-[1024px]:hidden"
+          href="../pages/contact.html"
+          target="_blank"
+        >
+          Contact us
+        </a>
+
+        <!-- Burger-menu -->
+        <input type="checkbox" id="burger" class="peer hidden" />
+
+        <label
+          for="burger"
+          class="absolute right-8 top-10 cursor-pointer lg:hidden"
+        >
+          <img src="../images/burger-menu.png" alt="burger" class="w-8 h-8" />
+        </label>
+
+        <div
+          class="fixed top-0 left-0 w-[250px] h-screen bg-white flex flex-col gap-5 p-5 -translate-x-full peer-checked:translate-x-0 transition lg:hidden z-50"
+        >
+          <a
+            class="hover:text-[#F2C79B] duration-500 hover:bg-[#FFD2A4] duration-500 rounded-xl hover:flex justify-center duration-500"
+            href="./index.html"
+            class="text-black uppercase"
+            >Home</a
+          >
+          <a
+            class="hover:text-[#F2C79B] duration-500 hover:bg-[#FFD2A4] duration-500 rounded-xl hover:flex justify-center duration-500"
+            href="./pages/about-us.html"
+            class="text-black uppercase"
+            >About us</a
+          >
+          <a
+            class="hover:text-[#F2C79B] duration-500 hover:bg-[#FFD2A4] duration-500 rounded-xl hover:flex justify-center duration-500"
+            href="./pages/sermon.html"
+            class="text-black uppercase"
+            >Sermon</a
+          >
+          <a
+            class="hover:text-[#F2C79B] duration-500 hover:bg-[#FFD2A4] duration-500 rounded-xl hover:flex justify-center duration-500"
+            href="./pages/blog.html"
+            class="text-black uppercase"
+            >Blog</a
+          >
+          <a
+            class="hover:text-[#F2C79B] duration-500 hover:bg-[#FFD2A4] duration-500 rounded-xl hover:flex justify-center duration-500"
+            href="./pages/contact.html"
+            class="text-black uppercase"
+            >Contact us</a
+          >
+        </div>
+      </div>
+    </header>
+    <main>
+      <!-- Blog  -->
+      <section class="text-black w-full max-w-[1540px] px-5 mx-auto">
+        <div class="relative">
+          <div class="text-center uppercase pt-32 pb-16">
+            <p>OUR BLOG</p>
+            <h2 class="font-bold text-[48px]">most recent post</h2>
+          </div>
+          <div class="flex">
+            <img
+              class="pl-[150px]"
+              src="../images/Children.png"
+              alt="Children"
+            />
+            <div>
+              <div class="pl-12 uppercase flex justify-between">
+                <span> Tuesday 13 May, 2022 </span>
+                <span class="pr-[85px]">By John Hunau Deo</span>
+              </div>
+              <h3 class="pt[12px] pb-4 pl-12 text-[32px] font-bold uppercase">
+                Church was doing what he often <br />
+                did when dropped An oracle
+              </h3>
+              <p class="pl-12">
+                True kindness comes from understanding and caring for others.
+                It’s shown in simple actions — offering help, listening with
+                attention, or sharing a smile. Even the smallest gestures can
+                brighten someone’s day and create a ripple of positivity.
+                Choosing compassion not only helps others but also strengthens
+                our own sense of purpose and connection.
+              </p>
+              <a class="bg-[#FFD2A4] px-16 py-6 rounded-xl absolute right-[510px] bottom-[50px]" href="../pages/blog-post.html">Read more</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Blog -->
+      <section class="text-black pt-32 w-full max-w-[1540px] px-5 mx-auto">
+        <div>
+          <div class="uppercase text-center mb-16">
+            <h2 class="text-4xl font-bold">All blog posts</h2>
+          </div>
+          <ul class="flex justify-center gap-6 flex-wrap">
+            <li class="bg-[#FFFFFF] px-8 w-[302px]">
+              <p class="text-[#DC9853] pt-12 pb-4">Relationship</p>
+              <h3 class="text-[24px] font-bold">
+                THE BEST WAY TO INSPIRE PEOPLE
+              </h3>
+              <p class="pt-4">
+                Whether you’re near or far, you can stay connected. <br />
+                Listen to heartfelt sermons that <br />remind us we’re never
+                alone in our journey with God.
+              </p>
+              <div class="pt-12 text-[18px] pb-12">
+                By Mathew Johnson <br />
+                Tuesday 13 May, 2025
+              </div>
+            </li>
+
+            <li class="bg-[#FFFFFF] px-8 w-[302px]">
+              <p class="text-[#DC9853] pt-12 pb-4">Relationship</p>
+              <h3 class="text-[24px] font-bold">
+                HOW TO SHOW COMPASSION
+
+              </h3>
+              <p class="pt-4">
+                Join us as we share messages of love, faith, and transformation.
+                Watch or listen — and let your spirit be renewed.
+              </p>
+              <div class="pt-12 text-[18px] pb-12">
+                By Mathew Johnson <br />
+                Tuesday 13 May, 2025
+              </div>
+            </li>
+            <li class="bg-[#FFFFFF] px-8 w-[302px]">
+              <p class="text-[#DC9853] pt-12 pb-4">Relationship</p>
+              <h3 class="text-[24px] font-bold">
+              THE BIBLICAL PURPOSE OF MONEY
+              </h3>
+              <p class="pt-4">
+                Discover uplifting messages that touch the heart and inspire the
+                soul. Watch and listen to our weekly sermons to find peace,
+                faith, and hope in every word.
+              </p>
+              <div class="pt-12 text-[18px] pb-12">
+                By Mathew Johnson <br />
+                Tuesday 13 May, 2025
+              </div>
+            </li>
+            <li class="bg-[#FFFFFF] px-8 w-[302px]">
+              <p class="text-[#DC9853] pt-12 pb-4">Relationship</p>
+              <h3 class="text-[24px] font-bold">
+             WHAT IT MEANS TO BE A DISCIPLE
+              </h3>
+              <p class="pt-4">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+                eiusmod tempor.
+              </p>
+              <div class="pt-12 text-[18px] pb-12">
+                By Mathew Johnson <br />
+                Tuesday 13 May, 2021
+              </div>
+            </li>
+               <li class="bg-[#FFFFFF] px-8 w-[302px]">
+              <p class="text-[#DC9853] pt-12 pb-4">Relationship</p>
+              <h3 class="text-[24px] font-bold">
+                WHAT IT MEANS TO BELIEVE
+
+              </h3>
+              <p class="pt-4">
+                Whether you’re near or far, you can stay connected. <br />
+                Listen to heartfelt sermons that <br />remind us we’re never
+                alone in our journey with God.
+              </p>
+              <div class="pt-12 text-[18px] pb-12">
+                By Mathew Johnson <br />
+                Tuesday 13 May, 2025
+              </div>
+            </li>
+               <li class="bg-[#FFFFFF] px-8 w-[302px]">
+              <p class="text-[#DC9853] pt-12 pb-4">Relationship</p>
+              <h3 class="text-[24px] font-bold uppercase">
+               the modern chruch in 2022
+              </h3>
+              <p class="pt-4">
+                Whether you’re near or far, you can stay connected. <br />
+                Listen to heartfelt sermons that <br />remind us we’re never
+                alone in our journey with God.
+              </p>
+              <div class="pt-12 text-[18px] pb-12">
+                By Mathew Johnson <br />
+                Tuesday 13 May, 2025
+              </div>
+            </li>
+               <li class="bg-[#FFFFFF] px-8 w-[302px]">
+              <p class="text-[#DC9853] pt-12 pb-4">Relationship</p>
+              <h3 class="text-[24px] font-bold">
+                THE BEST WAY TO INSPIRE PEOPLE
+              </h3>
+              <p class="pt-4">
+                Whether you’re near or far, you can stay connected. <br />
+                Listen to heartfelt sermons that <br />remind us we’re never
+                alone in our journey with God.
+              </p>
+              <div class="pt-12 text-[18px] pb-12">
+                By Mathew Johnson <br />
+                Tuesday 13 May, 2025
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+    <!-- Footer -->
+   <footer class="bg-[#1C1D28] w-full max-w-[1540px] px-5 mx-auto mt-32">
+  <section class="flex flex-row justify-start max-[900px]:flex-col max-[900px]:gap-8">
+    <div class="pl-[110px] -mt-5 gap-[27px] uppercase max-[900px]:ml-[30px]">
+      <a href="./index.html">
+        <img class="mt-[100px] pb-7" src="./images/Bright-logo.svg" alt="Bright-logo" />
+      </a>
+      <address class="text-[#FFFFFF]">
+        <p class="pb-8">© Copyright Finsweet 2022</p>
+        <p class="pb-4">(480) 555-0103</p>
+        <p class="pb-4">4517 Washington Ave.</p>
+        <p class="pb-[72px]">finsweet@example.com</p>
+      </address>
+    </div>
+
+    <div>
+      <div class="pl-[278px] pt-[85px] max-[900px]:ml-[-150px] text-white">
+        <h2 class="text-xl pb-5">Quicklinks</h2>
+        <ul class="text-base uppercase">
+          <a href="./pages/about-us.html" target="_blank">
+            <li class="pb-6 hover:text-[#FFD2A4]">About us</li>
+          </a>
+          <a href="./pages/sermon.html" target="_blank">
+            <li class="pb-6 hover:text-[#FFD2A4]">Sermons</li>
+          </a>
+          <a href="./pages/sermon-event.html" target="_blank">
+            <li class="pb-6 hover:text-[#FFD2A4]">Events</li>
+          </a>
+          <a href="./pages/blog.html" target="_blank">
+            <li class="pb-6 hover:text-[#FFD2A4]">Blog</li>
+          </a>
+        </ul>
+      </div>
+    </div>
+
+    <div class="pl-[72px] pt-[50px] text-white max-[900px]:mt-10">
+      <h3 class="pt-[37px] pb-5 text-xl">Connect</h3>
+      <ul class="flex flex-row gap-4 max-[900px]:justify-start">
+        <a href="#"><li><img src="./images/Facebook.svg" alt="Facebook" /></li></a>
+        <a href="#"><li><img src="./images/twitter.svg" alt="Twitter" /></li></a>
+        <a href="#"><li><img src="./images/in.svg" alt="Group" /></li></a>
+      </ul>
+    </div>
+
+    <div class="px-[115px] pt-[70px] pb-[100px] max-[900px]:px-5">
+      <h2 class="uppercase text-3xl font-bold mb-10 text-white">
+        Subscribe to get Latest <br />
+        Updates and News
+      </h2>
+      <div class="relative">
+        <input
+          type="email"
+          placeholder="Yourmail@gmail.com"
+          name="email"
+          class="w-full max-w-[500px] h-[60px] rounded-xl border border-gray-500 pl-4 pr-4 text-sm text-white"
+        />
+        <a href="#" target="_blank">
+          <button
+            class="absolute top-px right-px uppercase bg-[#FFD2A4] px-[58px] py-[18px] rounded-2xl text-black hover:text-[#FFFFFF]"
+          >
+            Subscribe
+          </button>
+        </a>
+      </div>
+    </div>
+  </section>
+</footer>
+  </body>
+</html>

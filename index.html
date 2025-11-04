@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html class="h-full" lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Church | Home</title>
+    <link rel="stylesheet" href="./css/output.css" />
+  </head>
+  <body class="min-h-screen w-full overflow-x-hidden flex flex-col">
+  <!-- Header  -->
+  <header class="bg-[#0D0D0D] w-full max-w-[1540px] px-5 mx-auto sticky top-0 z-999">
+    <div class="flex items-center justify-between px-[110px] py-5 relative">
+      <!-- Logo -->
+      <a href="./index.html">
+        <img
+          class="w-32 h-32"
+          src="./images/White-logo.svg"
+          alt="White-Logo"
+        />
+      </a>
+
+      <!-- Navigation -->
+      <nav
+        class="uppercase flex items-center content-between gap-12 ml-[-450px] max-[1024px]:hidden pl-[130px]"
+      >
+        <a
+          class="text-[white] hover:text-[#F2C79B] duration-500"
+          href="./index.html"
+          target="_blank"
+          >Home</a
+        >
+        <a
+          class="text-[white] hover:text-[#F2C79B] duration-500"
+          href="./pages/about-us.html"
+          target="_blank"
+          >About us</a
+        >
+        <a
+          class="text-[white] hover:text-[#F2C79B] duration-500"
+          href="./pages/sermon.html"
+          target="_blank"
+          >Sermon</a
+        >
+        <a
+          class="text-[white] hover:text-[#F2C79B] duration-500"
+          href="./pages/blog.html"
+          target="_blank"
+          >Blog</a
+        >
+      </nav>
+
+      <a
+        class="bg-[#FFD2A4] hover:bg-[#F2C79B] hover:text-[#FFFFFF] transition-all duration-500 leading-1.6 uppercase mr-[110px] px-12 py-5 rounded-xl inline-block max-[1024px]:hidden"
+        href="./pages/contact.html"
+        target="_blank"
+      >
+        Contact us
+      </a>
+
+      <!-- Burger-menu -->
+      <input type="checkbox" id="burger" class="peer hidden" />
+
+      <label
+        for="burger"
+        class="absolute right-8 top-10 cursor-pointer lg:hidden"
+      >
+        <img src="./images/burger-menu.png" alt="burger" class="w-8 h-8" />
+      </label>
+
+      <div
+        class="fixed top-0 left-0 w-[250px] h-screen bg-white flex flex-col gap-5 p-5 -translate-x-full peer-checked:translate-x-0 transition lg:hidden z-50"
+      >
+        <a class="hover:text-[#F2C79B] duration-500 hover:bg-[#FFD2A4] duration-500 rounded-xl hover:flex justify-center duration-500" href="./index.html" class="text-black uppercase">Home</a>
+        <a class="hover:text-[#F2C79B] duration-500 hover:bg-[#FFD2A4] duration-500 rounded-xl hover:flex justify-center duration-500" href="./pages/about-us.html" class="text-black uppercase">About us</a>
+        <a class="hover:text-[#F2C79B] duration-500 hover:bg-[#FFD2A4] duration-500 rounded-xl hover:flex justify-center duration-500" href="./pages/sermon.html" class="text-black uppercase">Sermon</a>
+        <a class="hover:text-[#F2C79B] duration-500 hover:bg-[#FFD2A4] duration-500 rounded-xl hover:flex justify-center duration-500" href="./pages/blog.html" class="text-black uppercase">Blog</a>
+        <a class="hover:text-[#F2C79B] duration-500 hover:bg-[#FFD2A4] duration-500 rounded-xl hover:flex justify-center duration-500" href="./pages/contact.html" class="text-black uppercase">Contact us</a>
+      </div>
+    </div>
+  </header>
+
+    <!-- Hero -->
+    <main class="text-white w-full lg:flex flex-col">
+      <div
+        class="relative overflow-hidden h-screen w-full max-w-[1540px] px-5 mx-auto"
+      >
+        <div
+          class="absolute inset-0 bg-[url(../images/woman.jpg)] bg-cover bg-center"
+        >
+          <div class="ml-[110px]">
+            <h3 class="text-[16px] pt-32 pb-4 uppercase max-[900px]:text-sm">
+              <b>Welcome to our CHURCH</b>
+            </h3>
+            <h1
+              class="text-[64px] uppercase leading-[82px] max-[900px]:text-3xl"
+            >
+              <b>Become a part of <br />our community</b>
+            </h1>
+            <a href="#">
+              <button
+                class="bg-[#FFD2A4] hover:text-[#FFFFFF] duration-500 text-[#161722] leading-4 rounded-xl mt-8 uppercase px-16 py-6"
+              >
+                Learn more
+              </button>
+            </a>
+            <div class="flex items-center gap-3 mt-[77px]">
+              <img src="./images/Line.svg" alt="Line" />
+              <p>
+                A place where peace meets prayer — <br />
+                find your spiritual connection.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main  -->
+
+      <section class="text-black w-full max-w-[1540px] px-5 mx-auto">
+        <div class="uppercase text-center mb-16 mt-32">
+          <p class="text-base">sub-headline</p>
+          <h2 class="text-4xl font-bold leading-16">
+            a church that's relevant
+          </h2>
+        </div>
+        <ul class="flex flex-col md:flex-row md:justify-between gap-8">
+          <li class="ml-[110px] bg-[#FFF5EB] relative">
+            <span>
+              <img
+                class="object-cover rounded-full p-3 bg-[#FFD2A4] mt-20 ml-20"
+                src="./images/Icon.svg"
+                alt="Icon"
+              />
+            </span>
+            <h3 class="text-3xl pl-20 pt-6 font-bold uppercase ">About us</h3>
+            <p class="px-20 pt-2 pb-20">
+              Our church is a place where everyone is welcome — a home to grow
+              in faith, share love, and serve the community together. We believe
+              in compassion, unity, and spreading hope through every act of
+              kindness.
+            </p>
+            <div
+              class="absolute bottom-0 w-full border-b border-[#FFD2A4] border-15"
+            ></div>
+          </li>
+          <li class="ml-6 bg-[#FFF5EB] relative">
+            <span>
+              <img
+                class="object-cover rounded-full p-3 bg-[#FFD2A4] mt-20 ml-20"
+                src="./images/wifi.png"
+                alt="Wifi"
+              />
+            </span>
+            <h3 class="text-3xl pl-20 pt-6 font-bold uppercase">
+              Get involved
+            </h3>
+            <p class="px-20 pt-2 pb-20">
+              Join us in making a difference — through worship, community
+              service, and fellowship. Whether you volunteer, attend events, or
+              simply share your presence, you are a vital part of our growing
+              family of faith.
+            </p>
+            <div
+              class="absolute bottom-0 w-full border-b border-[#FFD2A4] border-15"
+            ></div>
+          </li>
+          <li class="ml-6 bg-[#FFF5EB] mr-[110px] relative">
+            <span>
+              <img
+                class="object-cover rounded-full p-3 bg-[#FFD2A4] mt-20 ml-20"
+                src="./images/giving_heart.svg"
+                alt="heart"
+              />
+            </span>
+            <h3 class="text-3xl pl-20 pt-6 font-bold uppercase">Giving back</h3>
+            <p class="px-20 pt-2 pb-20">
+              We believe in sharing our blessings with those in need. Through
+              donations, volunteering, and community outreach, we strive to make
+              a positive impact and spread kindness wherever we go.
+            </p>
+            <div
+              class="absolute bottom-0 w-full border-b border-[#FFD2A4] border-15"
+            ></div>
+          </li>
+        </ul>
+      </section>
+
+     <section class="w-full max-w-[1540px] px-5 mx-auto py-32 text-black">
+  <div class="text-center mb-16">
+    <p class="mb-4 uppercase text-sm ">SUB-HEADLINE</p>
+    <h2 class="text-4xl md:text-5xl font-bold uppercase">Love and Compassion</h2>
+    <p class="mt-8 mx-auto max-w-3xl">
+      Love and compassion guide everything we do. We open our hearts to
+      those in need, offering support, care, and understanding to all
+      who seek comfort. Through every service and act of kindness, we
+      aim to reflect the light of faith and bring people closer together
+      in unity and hope. Each smile, word, and gesture carries the power
+      to heal, inspire, and strengthen our community in love.
+    </p>
+  </div>
+
+  <div class="text-center mb-20">
+    <a href="#"
+       class="inline-block bg-[#FFD2A4] text-black uppercase rounded-xl px-12 py-4 hover:text-white transition duration-500">
+      Read more
+    </a>
+  </div>
+
+  <div class="flex flex-wrap justify-center gap-6 relative">
+    <img class="w-72 md:w-80" 
+    src="./images/a-bearded-man-praying-5206040.png" alt="Man" />
+    <img class="w-96 md:w-[390px]" 
+    src="./images/man-and-woman-reading-book-while-sitting-on-pews-8468470.png" alt="Couple" />
+    <img class="w-72 md:w-80" 
+    src="./images/people-sitting-on-brown-pews-8674151.png" alt="People" />
+  </div>
+
+  <div class="text-center mt-32 max-w-3xl mx-auto">
+    <p class="uppercase text-sm ">Our Mission & Vision</p>
+    <h3 class="text-3xl md:text-4xl font-bold uppercase mt-2">Celebrate With Us</h3>
+    <p class="mt-6 ">
+      Join us every week to celebrate faith, love, and togetherness. Our
+      gatherings bring people closer through worship, joy, and shared
+      purpose — reminding us that every day is a blessing to cherish.
+    </p>
+    <a href="#" class="pt-8 items-center mt-6 hover:text-[#FFB347] transition">
+      Read more
+    </a>
+  </div>
+</section>
+
+
+      <!-- Benefits -->
+
+      <section
+        class="mt-[1300px] bg-[#F5F2F0] w-full max-w-[1540px] px-5 mx-auto"
+      >
+        <div class="text-black mt-32 text-center mb-16">
+          <p class="uppercase">Watch and listen</p>
+          <h2 class="uppercase text-4xl font-bold pt-5">
+            THE benefits of <br />
+            joining our church
+          </h2>
+        </div>
+
+        <ul class="flex flex-row flex-wrap gap-6 justify-center md:justify-start">
+          <li
+            class="bg-[url(../images/nun.png)] w-full max-w-[302px] min-h-96 bg-center bg-cover bg-no-repeat ml-[110px] flex flex-col justify-end text-white"
+          >
+            <div>
+              <h3 class="px-8 font-bold text-xl">
+                WATCH AND LISTEN TO <br />
+                OUR SERMONS
+              </h3>
+              <p class="relative bottom-8 px-8 text-sm md:hidden">
+                Find inspiration and peace through our weekly sermons — messages
+                that uplift your spirit and strengthen your faith.
+              </p>
+            </div>
+          </li>
+          <li
+            class="bg-[url(../images/a-statue-holding-a-holy-book-5613134.png)] max-w-[302px] min-h-96 bg-center bg-cover bg-no-repeat flex flex-col justify-end text-white"
+          >
+            <div>
+              <h3 class="pb-8 px-8 text-xl font-bold">
+                WATCH AND LISTEN TO OUR SERMONS
+              </h3>
+            </div>
+          </li>
+          <li
+            class="bg-[url(../images/man-people-woman-connection-6276711.png)] max-w-[302px] min-h-96 bg-center bg-cover bg-no-repeat flex flex-col justify-end text-white"
+          >
+            <div>
+              <h3 class="pb-8 px-8 text-xl font-bold">
+                WATCH AND LISTEN TO OUR SERMONS
+              </h3>
+            </div>
+          </li>
+          <li
+            class="bg-[url(../images/woman-in-blue-tank-top-and-man-in-red-shirt-painting-3795022.png)] max-w-[302px] min-h-96 bg-center bg-cover bg-no-repeat flex flex-col justify-end text-white"
+          >
+            <div>
+              <h3 class="pb-8 px-8 text-xl font-bold">
+                WATCH AND LISTEN TO OUR SERMONS
+              </h3>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Sermons -->
+      <section class="mt-64 w-full max-w-[1540px] px-5 mx-auto">
+        <div class="container mx-auto">
+          <div class="uppercase ml-[110px]">
+            <div class="uppercase text-center mb-16 mt-32">
+              <p class="font-normal text-[16px] text-black text-center mt-32">
+                Upcoming SERMONS
+              </p>
+              <h2 class="font-bold text-[48px] text-black text-center">
+                join us and become part <br />
+                of something great
+              </h2>
+            </div>
+
+            <div class="flex flex-col md:flex-row items-center md:items-start gap-8">
+  <div class="bg-[#FFF5EB] w-full md:w-[435px] flex flex-col justify-between">
+    <span class="text-black uppercase flex flex-col ml-auto mr-auto mt-8 md:ml-[378px]">
+      <div class="font-bold">20</div>
+      <span>july</span>
+    </span>
+    <p class="text-[12px] text-[#A54E2B] font-bold ml-auto mr-auto md:ml-[89px] uppercase pb-4">
+      Upcoming Event
+    </p>
+    <h3 class="font-bold text-[24px] uppercase text-black ml-auto mr-auto md:ml-[89px]">
+      WATCH AND LISTEN <br /> TO OUR SERMONS
+    </h3>
+    <p class="capitalize text-[16px] mt-4 ml-auto mr-auto md:ml-[89px] text-black">
+      Each sermon brings wisdom, love, and guidance to help you live with purpose and belief.
+    </p>
+
+    <div class="ml-auto mr-auto md:ml-[89px] flex mt-8">
+      <img src="images/Clock icon.svg" alt="clock" />
+      <p class="text-[16px] ml-4 text-black">
+        Friday <time datetime="23:39"> 23:39 </time> IST <br />
+        Saturday <time datetime="11:20">11:20</time> ISD
+      </p>
+    </div>
+
+    <div class="ml-auto mr-auto md:ml-[89px] flex mt-4">
+      <img src="./images/address.svg" alt="icon" />
+      <address class="text-[16px] text-black mt-4 ml-4">
+        No 233 Main St. New York,<br />
+        United States
+      </address>
+    </div>
+
+    <div class="mt-8 ml-auto mr-auto md:ml-[153px] mb-[50px]">
+      <a class="text-[16px] uppercase text-[#FFD2A4] bg-[#161722] py-6 px-16 rounded-xl hover:text-[#FFFFFF] transition-all duration-500" href="#">Register</a>
+    </div>
+  </div>
+
+  <img class="w-full md:w-[845px] h-auto object-cover" src="./images/angel_satana.png" alt="angel" />
+</div>
+
+
+            <a
+              href="#"
+              class="flex gap-[5px] justify-end mr-[110px] mt-8 text-center text-black capitalize font-bold"
+            >
+              View all Sermons
+              <img class="w-[30px]" src="./images/right-arrow.png" alt="" />
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Quote  -->
+     <section class="text-black mt-[120px] w-full max-w-[1540px] mx-auto">
+  <div class="relative">
+    <div
+      class="bg-[#FFFFFF] w-full sm:w-3xl h-[480px] absolute top-[200px] sm:top-[400px] left-1/2 transform -translate-x-1/2 sm:left-[400px]"
+    >
+      <h2 class="text-2xl sm:text-4xl font-bold uppercase pt-[50px] sm:pt-[72px] pl-6 sm:pl-12">
+        We want to <br />
+        serve the world <br />
+        around us
+      </h2>
+      <p class="pt-2 sm:pt-4 pl-6 sm:pl-12 text-sm sm:text-base">
+        Our mission is simple — to make the world <br />
+        a little brighter.
+      </p>
+      <div class="mt-8 sm:mt-[50px] ml-6 sm:ml-12">
+        <a
+          class="bg-[#FFD2A4] px-10 sm:px-16 py-4 sm:py-6 rounded-xl uppercase hover:text-[#FFFFFF] duration-500"
+          href="#"
+        >Visit</a>
+      </div>
+
+      <div class="absolute left-1/2 sm:left-[500px] transform -translate-x-1/2 sm:translate-x-0 bottom-[80px] sm:bottom-[150px]">
+        <img
+          class="w-[120px] sm:w-[187px] bg-[#FFF5EB] hidden sm:block"
+          src="./images/quote.png"
+          alt="Quote"
+        />
+      </div>
+
+      <div class="pt-[150px] border-b-4 sm:border-b-20 border-[#FFD2A4]"></div>
+    </div>
+
+    <img class="w-full max-w-[1600px]" src="./images/Church.png" alt="Church" />
+  </div>
+</section>
+
+
+      <!-- Blog -->
+      <section class="text-black pt-32 w-full max-w-[1540px] px-5 mx-auto">
+        <div>
+          <div class="uppercase text-center mb-16">
+            <p class="text-base pb-4">Read our Blog</p>
+            <h2 class="text-4xl font-bold">SHARE, INSPIRE, INNOVATE</h2>
+          </div>
+          <ul class="flex justify-center gap-6 flex-wrap">
+            <li class="bg-[#FFF5EB] px-8 w-[302px]">
+              <p class="text-[#DC9853] pt-12 pb-4">Relationship</p>
+              <h3 class="text-[24px] font-bold">
+                WATCH AND LISTEN <br />
+                TO OUR SERMONS
+              </h3>
+              <p class="pt-4">
+                Whether you’re near or far, you can stay connected. <br />
+                Listen to heartfelt sermons that <br />remind us we’re never
+                alone in our journey with God.
+              </p>
+              <div class="pt-12 text-[18px] pb-12">
+                By Mathew Johnson <br />
+                Tuesday 13 May, 2025
+              </div>
+            </li>
+
+            <li class="bg-[#FFF5EB] px-8 w-[302px]">
+              <p class="text-[#DC9853] pt-12 pb-4">Relationship</p>
+              <h3 class="text-[24px] font-bold">
+                WATCH AND LISTEN <br />
+                TO OUR SERMONS
+              </h3>
+              <p class="pt-4">
+                Join us as we share messages of love, faith, and transformation.
+                Watch or listen — and let your spirit be renewed.
+              </p>
+              <div class="pt-12 text-[18px] pb-12">
+                By Mathew Johnson <br />
+                Tuesday 13 May, 2025
+              </div>
+            </li>
+            <li class="bg-[#FFF5EB] px-8 w-[302px]">
+              <p class="text-[#DC9853] pt-12 pb-4">Relationship</p>
+              <h3 class="text-[24px] font-bold">
+                WATCH AND LISTEN TO OUR SERMONS
+              </h3>
+              <p class="pt-4">
+                Discover uplifting messages that touch the heart and inspire the
+                soul. Watch and listen to our weekly sermons to find peace,
+                faith, and hope in every word.
+              </p>
+              <div class="pt-12 text-[18px] pb-12">
+                By Mathew Johnson <br />
+                Tuesday 13 May, 2025
+              </div>
+            </li>
+            <li class="bg-[#FFF5EB] px-8 w-[302px]">
+              <p class="text-[#DC9853] pt-12 pb-4">Relationship</p>
+              <h3 class="text-[24px] font-bold">
+                WATCH AND LISTEN TO OUR SERMONS
+              </h3>
+              <p class="pt-4">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+                eiusmod tempor.
+              </p>
+              <div class="pt-12 text-[18px] pb-12">
+                By Mathew Johnson <br />
+                Tuesday 13 May, 2021
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+   <footer class="bg-[#1C1D28] w-full max-w-[1540px] px-5 mx-auto mt-32">
+  <section class="flex flex-row justify-start max-[900px]:flex-col max-[900px]:gap-8">
+    <div class="pl-[110px] -mt-5 gap-[27px] uppercase max-[900px]:ml-[30px]">
+      <a href="./index.html">
+        <img class="mt-[100px] pb-7" src="./images/Bright-logo.svg" alt="Bright-logo" />
+      </a>
+      <address class="text-[#FFFFFF]">
+        <p class="pb-8">© Copyright Finsweet 2022</p>
+        <p class="pb-4">(480) 555-0103</p>
+        <p class="pb-4">4517 Washington Ave.</p>
+        <p class="pb-[72px]">finsweet@example.com</p>
+      </address>
+    </div>
+
+    <div>
+      <div class="pl-[278px] pt-[85px] max-[900px]:ml-[-150px] text-white">
+        <h2 class="text-xl pb-5">Quicklinks</h2>
+        <ul class="text-base uppercase">
+          <a href="./pages/about-us.html" target="_blank">
+            <li class="pb-6 hover:text-[#FFD2A4]">About us</li>
+          </a>
+          <a href="./pages/sermon.html" target="_blank">
+            <li class="pb-6 hover:text-[#FFD2A4]">Sermons</li>
+          </a>
+          <a href="./pages/sermon-event.html" target="_blank">
+            <li class="pb-6 hover:text-[#FFD2A4]">Events</li>
+          </a>
+          <a href="./pages/blog.html" target="_blank">
+            <li class="pb-6 hover:text-[#FFD2A4]">Blog</li>
+          </a>
+        </ul>
+      </div>
+    </div>
+
+    <div class="pl-[72px] pt-[50px] text-white max-[900px]:mt-10">
+      <h3 class="pt-[37px] pb-5 text-xl">Connect</h3>
+      <ul class="flex flex-row gap-4 max-[900px]:justify-start">
+        <a href="#"><li><img src="./images/Facebook.svg" alt="Facebook" /></li></a>
+        <a href="#"><li><img src="./images/twitter.svg" alt="Twitter" /></li></a>
+        <a href="#"><li><img src="./images/in.svg" alt="Group" /></li></a>
+      </ul>
+    </div>
+
+    <div class="px-[115px] pt-[70px] pb-[100px] max-[900px]:px-5">
+      <h2 class="uppercase text-3xl font-bold mb-10 text-white">
+        Subscribe to get Latest <br />
+        Updates and News
+      </h2>
+      <div class="relative">
+        <input
+          type="email"
+          placeholder="Yourmail@gmail.com"
+          name="email"
+          class="w-full max-w-[500px] h-[60px] rounded-xl border border-gray-500 pl-4 pr-4 text-sm text-white"
+        />
+        <a href="#" target="_blank">
+          <button
+            class="absolute top-px right-px uppercase bg-[#FFD2A4] px-[58px] py-[18px] rounded-2xl text-black hover:text-[#FFFFFF]"
+          >
+            Subscribe
+          </button>
+        </a>
+      </div>
+    </div>
+  </section>
+</footer>
+
+  </body>
+</html>
